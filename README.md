@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Vanderson Erlan 👋</h1>
 <p align="center">
-  <b>Python & AI Engineer</b> · LLM pipelines and back-ends · Freelance developer<br>
+  <b>Python & AI Developer</b> · LLM pipelines and back-ends · Freelance developer<br>
   📍 Fortaleza, Brazil · open to remote work
 </p>
 
