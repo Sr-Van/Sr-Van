@@ -11,15 +11,15 @@
 
 ---
 
-### 🧑‍💻 About me
+### About me
 
 I build Python systems that put AI models to work: pipelines that combine speech, vision and LLMs, and the APIs that serve them.
 
-- 🤖 I connect models to real products: **Whisper** for transcription, **OpenCV** for vision, and LLMs through any **OpenAI-compatible** provider
-- ⚙️ I build back-ends with **FastAPI** and **Flask** on top of **PostgreSQL** and **MongoDB**
-- 💻 I come from front-end: **TypeScript** is the language I have used the most, so I also build the interface people use, with **Angular**, **Astro** and **Tailwind CSS**
-- 💼 I build websites and web apps for freelance clients
-- 🎓 Computer Science student
+- I connect models to real products: **Whisper** for transcription, **OpenCV** for vision, and LLMs through any **OpenAI-compatible** provider
+- I build back-ends with **FastAPI** and **Flask** on top of **PostgreSQL** and **MongoDB**
+- I come from front-end: **TypeScript** is the language I have used the most, so I also build the interface people use, with **Angular**, **Astro** and **Tailwind CSS**
+- I build websites and web apps for freelance clients
+- Computer Science student
 
 ---
 
